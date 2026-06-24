@@ -1,0 +1,122 @@
+identity:
+  name: "Jane Doe"
+  current_title: "Solutions Engineer"
+  years_experience: 4
+  location: "San Francisco, CA"
+  positioning_statement: |
+    Solutions engineer with 4 years of pre-sales experience in SaaS. I translate
+    complex platform capabilities into outcomes that resonate with technical and
+    non-technical buyers alike, and I bring strong full-cycle closing instincts
+    into the SE role.
+  target_roles:
+    - "Solutions Engineer"
+    - "Pre-Sales Engineer"
+    - "Sales Engineer"
+  target_industries:
+    - "SaaS"
+    - "Fintech"
+  target_company_size:
+    - "Series B–D"
+    - "Public"
+  deal_breakers:
+    - "Fully on-site"
+    - "Non-SaaS"
+
+experience:
+  - company: "Acme Corp"
+    title: "Solutions Engineer"
+    start: "2021-03"
+    end: "present"
+    summary: |
+      Full-cycle SE at a mid-market SaaS platform, owning demos, POCs, and technical
+      deal qualification for enterprise accounts across the western region.
+    achievements:
+      - description: |
+          Redesigned the demo environment to support multi-tenant walkthroughs,
+          cutting custom demo prep time from 4 hours to 45 minutes.
+        impact: "Enabled 3x more demos per week; closed 2 strategic accounts in Q3."
+        skills:
+          - "demo engineering"
+          - "stakeholder communication"
+        story_ready: true
+        tags:
+          - "efficiency"
+          - "demo"
+
+  - company: "Beta SaaS"
+    title: "Account Executive"
+    start: "2019-06"
+    end: "2021-02"
+    summary: |
+      Closed mid-market accounts from inbound and SDR-sourced pipeline. Consistently
+      at 110%+ of quota; promoted to team lead after 12 months.
+    achievements:
+      - description: "Managed and closed a 12-month enterprise deal worth $480K ARR."
+        impact: "Largest deal in company history at time of close."
+        skills:
+          - "enterprise sales"
+          - "negotiation"
+        story_ready: false
+        tags:
+          - "quota_attainment"
+
+technical_skills:
+  - name: "REST APIs"
+    depth: "working"
+    notes: "Comfortable reading and explaining API docs; has built basic integrations."
+  - name: "Salesforce"
+    depth: "working"
+    notes: "Daily use for pipeline management and forecasting."
+  - name: "SQL"
+    depth: "awareness"
+    notes: "Can read queries; has not written production SQL."
+
+domain_skills:
+  - name: "Discovery & Technical Qualification"
+    depth: "deep"
+    notes: "Core SE competency across all roles."
+  - name: "Demo Delivery"
+    depth: "deep"
+    notes: "200+ custom demos delivered across SaaS products."
+  - name: "Proposal Writing"
+    depth: "working"
+    notes: "SOWs, ROI models, and executive summaries."
+
+stories:
+  - tag: "demo_redesign_impact"
+    situation: |
+      Demo environment was a single shared tenant. Every custom demo required 4 hours
+      of manual setup by the SE, creating a bottleneck before every enterprise call.
+    task: |
+      Redesign the demo environment to allow rapid, per-account customization without
+      rebuilding from scratch each time.
+    action: |
+      Built a templated multi-tenant demo scaffold with seed data scripts for five
+      common customer archetypes. Coordinated with engineering to expose a config
+      flag that let SEs swap branding and data in under 10 minutes.
+    result: |
+      Demo prep dropped from 4 hours to 45 minutes. Team ran 3x the number of demos
+      in Q3 and closed two strategic accounts that required same-week turnarounds.
+    skills_demonstrated:
+      - "demo_engineering"
+      - "cross_functional_coordination"
+      - "process_improvement"
+
+certifications:
+  - name: "AWS Cloud Practitioner"
+    issuer: "Amazon Web Services"
+    date: "2022-08"
+
+education:
+  - degree: "B.S., Computer Science"
+    institution: "State University"
+    year: 2019
+
+career_narrative: |
+  I started in quota-carrying AE roles at early-stage SaaS companies, where I learned
+  to run full-cycle deals from outbound through close. Moving into an SE function was
+  deliberate — I wanted to get closer to the product and own the technical proof layer
+  of the sales cycle. The combination of commercial instincts and technical depth is
+  what I bring to every deal: I can hold a deep architectural conversation with a CTO
+  and then translate the same capability into a CFO-friendly business case in the next
+  meeting.

@@ -1,0 +1,513 @@
+identity:
+  name: "Evan Hill"
+  current_title: "Freelance Web & IT"
+  years_experience: 2
+  location: "St. Petersburg, FL"
+  positioning_statement: |
+    Solutions engineer with 2 years of SaaS pre-sales experience and a longer background
+    in full-cycle commercial selling. What I do well is build a technical narrative that
+    makes fit feel self-evident — reading where each stakeholder is on the buy-in curve,
+    finding the integration question that's actually a deal gate, and translating platform
+    capabilities into outcomes that land differently depending on who's in the room. I'm
+    targeting SE and PSE roles in SaaS and health tech where technical complexity and
+    commercial judgment both matter.
+  target_roles:
+    - "Sales Engineer"
+    - "Solutions Consultant"
+    - "Pre-Sales Engineer"
+    - "Solutions Engineer"
+  target_industries:
+    - "SaaS"
+    - "Health Tech"
+  target_company_size:
+    - "Mid-market"
+    - "Enterprise"
+  deal_breakers:
+    - "Fully on-site"
+
+experience:
+  - company: "Self-Directed"
+    title: "Full-Stack Engineering"
+    start: "2024-01"
+    end: "present"
+    summary: |
+      Self-directed full-stack engineering investment building OverHere, a real-time
+      location-based anonymous social platform for spontaneous in-person connection.
+      Stack: TypeScript, Next.js, React, Supabase, PostgreSQL. Focus on production-grade
+      architecture decisions, authentication, data flow, and implementation tradeoffs.
+    achievements:
+      - description: |
+          Built OverHere end-to-end: real-time check-in presence, ephemeral messaging,
+          business owner verification flow, fraud scoring, and admin dashboard. Implemented
+          Supabase Realtime with TanStack Query cache invalidation for sub-second presence
+          updates without custom WebSocket infrastructure.
+        impact: |
+          Functional production-ready application demonstrating hands-on fluency in REST
+          APIs, authentication, real-time systems, and multi-role access control.
+        skills:
+          - "full-stack development"
+          - "real-time systems"
+          - "authentication"
+          - "PostgreSQL"
+          - "Next.js"
+          - "TypeScript"
+        story_ready: false
+        tags:
+          - "technical_depth"
+          - "self_directed"
+      - description: |
+          Implemented Google Places API caching layer using 30-day TTL with upsert logic
+          and branded type validation, replacing per-request API calls.
+        impact: |
+          ~100x reduction in Google Places API call volume, making infrastructure cost
+          predictable at scale.
+        skills:
+          - "API integration"
+          - "caching"
+          - "TypeScript"
+          - "PostgreSQL"
+        story_ready: false
+        tags:
+          - "technical_depth"
+          - "cost_optimization"
+      - description: |
+          Debugged Row Level Security failure that broke core data flows after enabling
+          database-layer authorization. Isolated the issue by disabling RLS temporarily,
+          studied Supabase policy evaluation in authenticated session contexts, tested
+          queries directly in SQL under different user contexts, and iterated on policy
+          logic until security and functionality were both preserved.
+        impact: |
+          Secure RLS implementation with no loss of functionality. Developed firsthand
+          understanding of how data-layer authorization shapes system behavior — directly
+          applicable to discussing secure integrations in regulated environments.
+        skills:
+          - "PostgreSQL"
+          - "RLS"
+          - "authentication"
+          - "debugging"
+          - "security"
+        story_ready: true
+        tags:
+          - "technical_depth"
+          - "debugging"
+          - "security"
+          - "health_tech_relevance"
+
+  - company: "Self-Employed"
+    title: "Freelance Web & IT"
+    start: "2020-08"
+    end: "present"
+    summary: |
+      WordPress website builds and general IT services for small businesses, HOA boards,
+      and independent operators. Owned full client-facing discovery, scope, and closing
+      workflows for small technical projects. Current clients include a long-term HOA
+      board in St. Thomas, VI retained for 6 years.
+    achievements:
+      - description: |
+          Conducted pre-build feasibility assessment for HOA client's proposed tennis court
+          reservation system. Mapped digital edge cases before identifying offline adoption
+          and enforcement failure modes that would cause the system to fail regardless of
+          technical quality. Recommended against the project.
+        impact: |
+          Prevented wasted client spend on an unviable project. Honest pushback against
+          enthusiastic non-technical stakeholders built trust that has sustained a 6-year
+          retained client relationship billed at an hourly rate.
+        skills:
+          - "scope definition"
+          - "feasibility assessment"
+          - "client communication"
+          - "discovery"
+        story_ready: true
+        tags:
+          - "non_technical_client"
+          - "pushback"
+          - "scope_definition"
+          - "interpersonal"
+      - description: |
+          Owned full discovery, scope, proposal, and closing workflow for small technical
+          projects. Translated business needs into feasible deliverables, surfaced technical
+          blockers early, and managed proposal-to-contract execution with PandaDoc.
+        impact: |
+          Consistent project delivery for retained clients over 5+ years. Hourly billing
+          model sustained by client trust in pre-build judgment and scope management.
+        skills:
+          - "discovery"
+          - "proposal writing"
+          - "scope definition"
+          - "client communication"
+        story_ready: false
+        tags:
+          - "full_cycle"
+          - "client_management"
+
+  - company: "StoragePug"
+    title: "Solutions Engineer"
+    start: "2018-01"
+    end: "2020-02"
+    summary: |
+      Recruited as first commercial hire at a 6-month-old PropTech SaaS startup to win
+      early customers and build a repeatable full-cycle sales process from scratch.
+      Operated as sole SE and closer for the majority of tenure, working directly with
+      founders and a small engineering team on a product still in active development.
+    achievements:
+      - description: |
+          Won StoragePug's first customer by managing a technical dependency on PMS
+          selection ahead of solution confirmation. Surfaced PMS environment in early
+          discovery, timed founding engineer involvement strategically, and moved
+          assumptively forward based on a read of the prospect's likely infrastructure
+          choice.
+        impact: |
+          First revenue for the company. Established the integration qualification
+          framework used across subsequent deals.
+        skills:
+          - "discovery"
+          - "technical qualification"
+          - "demo"
+          - "integration"
+          - "deal judgment"
+        story_ready: true
+        tags:
+          - "complex_buyer"
+          - "technical_objection"
+          - "deal_judgment"
+          - "no_social_proof"
+      - description: |
+          Self-sourced 1,000+ leads, ran full sales pipeline in HubSpot, delivered 30
+          custom demos to non-technical buying groups of owners, marketers, and facility
+          operators, and closed 15 accounts over 2 years as the sole closer.
+        impact: |
+          50% demo-to-close rate. $112K in initial development contracts plus $3K MRR
+          from accounts closed during tenure.
+        skills:
+          - "pipeline management"
+          - "demo"
+          - "discovery"
+          - "proposal writing"
+          - "full-cycle sales"
+        story_ready: false
+        tags:
+          - "quota_attainment"
+          - "pipeline_management"
+          - "demo_delivery"
+      - description: |
+          Navigated PMS API integration compatibility as a recurring deal gate — assessing
+          prospect environments, leading internal build-vs-skip analysis when product gaps
+          existed, and evaluating prospect willingness to migrate to compatible
+          infrastructure when the gap was on their side.
+        impact: |
+          Prevented wasted sales cycles on unwinnable opportunities. Surfaced actionable
+          product gaps to engineering during active development phase as the primary
+          customer feedback loop.
+        skills:
+          - "technical qualification"
+          - "integration"
+          - "cross-functional coordination"
+          - "discovery"
+        story_ready: false
+        tags:
+          - "technical_objection"
+          - "cross_functional"
+          - "integration"
+      - description: |
+          Led StoragePug's strategic expansion into Texas as the only remote employee,
+          building the approach for distributed SE coverage without an existing playbook.
+        impact: |
+          Opened a new geographic market. Demonstrated ability to operate autonomously
+          in an early-stage environment with no established process or local support.
+        skills:
+          - "pipeline management"
+          - "full-cycle sales"
+          - "autonomous execution"
+        story_ready: false
+        tags:
+          - "strategic"
+          - "autonomous"
+
+  - company: "Cellular Sales (Verizon)"
+    title: "Online Reputation Director / Branch Manager"
+    start: "2014-02"
+    end: "2017-12"
+    summary: |
+      High-volume, quota-driven Verizon authorized retailer. Ranked top 10% in sales
+      from 2014–2016. Selected to manage an underperforming branch and drove significant
+      year-over-year gains across all key product lines.
+    achievements:
+      - description: |
+          Selected to manage an underperforming branch and drove year-over-year performance
+          improvements across all key product lines.
+        impact: |
+          New Activations +92%, Upgrades +33%, Insurance +35%, Total Revenue +56%
+          year-over-year.
+        skills:
+          - "full-cycle sales"
+          - "objection handling"
+          - "stakeholder management"
+        story_ready: false
+        tags:
+          - "quota_attainment"
+          - "leadership"
+          - "turnaround"
+      - description: |
+          Led mobile device and software education initiative for non-technical customers,
+          translating hardware, service, and application concepts into practical adoption
+          guidance.
+        impact: |
+          Contributed to overall branch revenue growth. Established a durable communication
+          pattern — translating technical complexity for non-technical audiences — that
+          carried directly into SE work at StoragePug.
+        skills:
+          - "technical communication"
+          - "non-technical audiences"
+          - "stakeholder navigation"
+        story_ready: false
+        tags:
+          - "non_technical_audience"
+          - "technical_communication"
+
+technical_skills:
+  - name: "TypeScript"
+    depth: "working"
+    notes: "Primary language for OverHere full-stack application. Used throughout UI, server actions, and database layer."
+  - name: "Next.js"
+    depth: "working"
+    notes: "App router, Server Actions, server-side auth, multi-step workflows. Primary framework for OverHere."
+  - name: "React"
+    depth: "working"
+    notes: "Component architecture, hooks, TanStack Query for server state management."
+  - name: "Node.js"
+    depth: "working"
+    notes: "Runtime environment for Next.js server-side work. Not used as a standalone server."
+  - name: "Supabase"
+    depth: "working"
+    notes: "Auth, Realtime subscriptions, Row Level Security, database migrations. Core infrastructure for OverHere."
+  - name: "PostgreSQL"
+    depth: "working"
+    notes: "Schema design, RLS policies, SQL query testing across user contexts, migrations via Drizzle ORM."
+  - name: "REST APIs"
+    depth: "working"
+    notes: "Consumed and reasoned about REST interfaces across StoragePug integrations (SiteLink PMS) and OverHere (Google Places). Solid understanding of request/response cycle, auth patterns, and error handling."
+  - name: "Authentication & Access Control (JWT, RBAC)"
+    depth: "working"
+    notes: "Implemented session-based auth and row-level access control via Supabase. Understands JWT lifecycle and RBAC patterns in practice."
+  - name: "Real-time Systems"
+    depth: "working"
+    notes: "Supabase Realtime with Postgres change subscriptions and TanStack Query cache invalidation. Polling fallback pattern implemented as contingency."
+  - name: "CLI / Terminal"
+    depth: "working"
+    notes: "Daily use in VSCode integrated terminal and Windows command line for development workflows, git, and package management."
+  - name: "HubSpot"
+    depth: "working"
+    notes: "Ran full sales pipeline at StoragePug — lead management, deal tracking, pipeline reporting across 1,000+ self-sourced leads."
+  - name: "OAuth 2.0"
+    depth: "awareness"
+    notes: "Understands the general flow conceptually. Has worked with Supabase Auth which implements OAuth under the hood but has not implemented the authorization code exchange step directly."
+  - name: "Webhooks & Event-driven Systems"
+    depth: "awareness"
+    notes: "Understands the pattern conceptually from building adjacent to event-driven systems. Has not implemented a webhook consumer or emitter."
+  - name: "Python"
+    depth: "awareness"
+    notes: "Basic familiarity. Has not used in a production project but has foundational exposure."
+  - name: "TLS / HTTPS"
+    depth: "awareness"
+    notes: "Understands conceptually — encryption in transit, certificate validation. Has not configured at infrastructure level."
+  - name: "Networking Fundamentals (TCP/IP, DNS, DHCP)"
+    depth: "awareness"
+    notes: "Conversational understanding. Has configured DNS records (A, CNAME, MX) for client sites in freelance work. Has not administered at infrastructure level."
+  - name: "Linux"
+    depth: "awareness"
+    notes: "Minimal direct usage. Command line comfort is via Windows CLI and VSCode terminal, not Linux-specific environments."
+  - name: "Salesforce"
+    depth: "awareness"
+    notes: "General familiarity as an end user. Has not administered or customized Salesforce."
+
+domain_skills:
+  - name: "Full-Cycle Sales"
+    depth: "deep"
+    notes: "Owned every stage from self-sourced prospecting through close at StoragePug and Verizon. Consistent thread across entire career."
+  - name: "Discovery & Technical Qualification"
+    depth: "deep"
+    notes: "PMS integration qualification at StoragePug, pre-build feasibility assessment in freelance. Practiced at surfacing the real gate before it becomes a late-stage blocker."
+  - name: "Demo Delivery (Non-Technical Audiences)"
+    depth: "deep"
+    notes: "30 custom demos at StoragePug to multi-stakeholder buying groups of owners, marketers, and operators. Strong pattern of calibrating technical depth to audience in real time."
+  - name: "Stakeholder Navigation"
+    depth: "deep"
+    notes: "Continuous thread across Verizon, StoragePug (owners/marketers/operators), and multi-year freelance client relationships including HOA boards. Comfortable navigating both technical and non-technical stakeholders in the same cycle."
+  - name: "Objection Handling"
+    depth: "deep"
+    notes: "High-volume quota environment at Verizon plus full-cycle SE closing at StoragePug. Comfortable with both technical and commercial objections. Track record of honest pushback that builds rather than damages relationships."
+  - name: "Pipeline Management"
+    depth: "deep"
+    notes: "Self-sourced and managed 1,000+ lead pipeline at StoragePug in HubSpot. Foundational at Verizon. Primarily a sales motion but directly relevant for SE/AE overlap roles at earlier-stage companies."
+  - name: "Proposal Writing"
+    depth: "working"
+    notes: "Final proposals at StoragePug, PandaDoc-driven contracts in freelance. Strong underlying technical and business writing skills with above-average legal awareness. Experience-level is working; underlying writing ability is stronger."
+  - name: "Scope & Requirements Definition"
+    depth: "working"
+    notes: "Developed practice of heightened requirements clarity with non-technical clients before any development begins. Hard-won through freelance experience where ambiguous scope leads to failed projects."
+  - name: "Cross-Functional Engineering Coordination"
+    depth: "working"
+    notes: "At StoragePug served as primary customer-to-engineering feedback loop during active product development. Timed technical resource involvement as a deliberate deal tool. Delivered structured handoff documentation."
+
+stories:
+  - tag: "technical_qualification_pms_dependency"
+    situation: |
+      StoragePug was a 6-month-old SaaS startup with zero customers, no brand credibility,
+      and no social proof. A prospect in Greenville, SC was evaluating the platform, but the
+      deal had a hard technical dependency: the prospect needed to select a compatible Property
+      Management System — specifically SiteLink — before StoragePug could confirm a solution.
+      The buying group was non-technical: owners and facility operators with no appetite for
+      deep integration conversations and no reason to trust a startup they'd never heard of.
+    task: |
+      Win StoragePug's first customer while managing an unresolved integration dependency,
+      building trust without brand credibility, and keeping deal momentum without
+      overcommitting cycles to a deal that couldn't fully close until the PMS question
+      resolved.
+    action: |
+      Surfaced the prospect's PMS environment in early discovery to map the technical
+      dependency and plan the narrative for the rest of the cycle. Made a deliberate
+      judgment to move assumptively forward — treating SiteLink as the likely choice
+      based on reading the prospect's existing infrastructure and direction — rather
+      than pausing the deal to formally confirm. Timed the introduction of a founding
+      engineer strategically: late enough that the prospect had formed initial trust,
+      early enough to establish technical credibility before assumptions about capability
+      hardened. Used the engineer's real-time presence to compress the back-and-forth
+      on deep technical questions rather than letting it drag across asynchronous threads.
+    result: |
+      Closed StoragePug's first customer. The PMS dependency resolved cleanly as predicted.
+      The qualification and timing approach established the integration assessment framework
+      used across subsequent deals.
+    skills_demonstrated:
+      - "technical_qualification"
+      - "discovery"
+      - "deal_judgment"
+      - "stakeholder_communication"
+      - "integration_assessment"
+
+  - tag: "feasibility_pushback_non_technical_client"
+    situation: |
+      A long-term HOA board client in St. Thomas was enthusiastic about building an online
+      tennis court reservation system to solve an equitable access problem — the same members
+      consistently claimed the best court times and there was no way to plan a game in advance.
+      The client is billed hourly, is non-technical, and was genuinely excited about the idea.
+      The technical infrastructure — an existing owner platform with populated member accounts
+      — made implementation look feasible on the surface, and most developers would have
+      started building without a second thought.
+    task: |
+      Assess the project before building and deliver an honest recommendation, even if it
+      meant pushing back against client enthusiasm on something they believed was already
+      decided — and doing so without an established trust relationship to soften the landing.
+    action: |
+      Before writing a line of code, worked through the actual requirements of a tennis court
+      reservation system: session interval definitions, abuse prevention, per-user booking
+      limits. While mapping digital edge cases, shifted focus to the offline adoption layer —
+      how would the HOA drive buy-in across all members? What happened when non-adopters
+      ignored the system? Was there an authority willing and able to enforce reservations in
+      the field? Concluded that the likely failure mode was a technically sound system with
+      no enforcement mechanism — members who adopted it would show up to occupied courts
+      with no recourse, trust in the system would collapse, and the project would be a waste
+      of money regardless of the technical implementation. Brought this prediction back to
+      the client with a clear recommendation against proceeding.
+    result: |
+      Client did not pursue the project, avoiding wasted spend. The willingness to push back
+      honestly — rather than taking the easy path of building what was asked — built the
+      foundation of a 6-year retained client relationship still active today. The client now
+      moves on from infeasible ideas more quickly as accumulated trust has reduced the need
+      to re-litigate the reasoning each time.
+    skills_demonstrated:
+      - "scope_definition"
+      - "feasibility_assessment"
+      - "client_communication"
+      - "objection_handling"
+      - "non_technical_stakeholder_management"
+
+  - tag: "technical_debugging_rls_authorization"
+    situation: |
+      While building OverHere — a real-time, location-based anonymous social platform built
+      on Next.js, Supabase, and PostgreSQL — Row Level Security was implemented at the
+      database layer to enforce proper authorization across user roles. Once enabled, core
+      data flows between the UI and the database stopped functioning entirely.
+    task: |
+      Diagnose and resolve the authorization layer failure without compromising the security
+      model that RLS was meant to enforce — and without an existing codebase to reference
+      or a team to pull in.
+    action: |
+      Isolated the failure by disabling RLS temporarily, which immediately restored
+      functionality and confirmed the problem was at the authorization layer rather than
+      in application logic. Studied how Supabase evaluates RLS policies in the context of
+      authenticated sessions. Tested queries directly in SQL under different user contexts
+      to observe policy behavior in isolation. Iterated on policy logic until both security
+      enforcement and expected application behavior were preserved simultaneously.
+    result: |
+      Secure, functioning RLS implementation with proper row-level access control across
+      user roles. Developed hands-on understanding of how data-layer authorization
+      fundamentally shapes system behavior — a conceptual foundation directly applicable
+      to discussing secure integrations in regulated environments such as electronic
+      health records platforms.
+    skills_demonstrated:
+      - "technical_debugging"
+      - "PostgreSQL"
+      - "RLS"
+      - "authentication"
+      - "security_architecture"
+      - "systematic_isolation"
+
+certifications:
+  - name: "User Experience for Web Designers"
+    issuer: "LinkedIn Learning"
+    date: "2019-07"
+  - name: "UX Foundations: Style Guides and Design Systems"
+    issuer: "LinkedIn Learning"
+    date: "2019-02"
+  - name: "Illustrator CC 2019 Essential Training"
+    issuer: "LinkedIn Learning"
+    date: "2019-01"
+  - name: "Advanced Google Analytics"
+    issuer: "Google"
+    date: "2018-11"
+  - name: "Google AdWords: Intermediate Techniques"
+    issuer: "LinkedIn Learning"
+    date: "2018-03"
+  - name: "Advanced Google AdWords 2017"
+    issuer: "LinkedIn Learning"
+    date: "2018-03"
+  - name: "Google AdWords Essential Training"
+    issuer: "LinkedIn Learning"
+    date: "2018-03"
+  - name: "Local SEO"
+    issuer: "LinkedIn Learning"
+    date: "2017-10"
+  - name: "Learning IP Addressing"
+    issuer: "LinkedIn Learning"
+    date: "2017-08"
+  - name: "Cybersecurity for IT Professionals"
+    issuer: "LinkedIn Learning"
+    date: "2017-08"
+  - name: "Cybersecurity with Cloud Computing"
+    issuer: "LinkedIn Learning"
+    date: "2017-08"
+  - name: "Creating Your Sales Process"
+    issuer: "LinkedIn Learning"
+    date: "2017-08"
+  - name: "Craft Your Sales Pitch with Competitive Differentiation"
+    issuer: "LinkedIn Learning"
+    date: "2017-08"
+
+education:
+  - degree: "B.S., Journalism and Electronic Media"
+    institution: "University of Tennessee"
+    year: 0
+
+career_narrative: |
+  My background runs from high-volume quota sales at Verizon through full-cycle solutions
+  engineering at a zero-customer PropTech SaaS startup, and into a period of deliberate
+  technical investment building production full-stack applications while maintaining
+  client-facing work. The through-line is consistent: I translate between technical
+  complexity and business outcomes for people who aren't engineers. At StoragePug I did
+  that inside a sales cycle — winning the first customer, closing 15 accounts solo, and
+  navigating integration qualification as a deal gate in an environment with no brand
+  credibility and no established process. The years since have been about closing the gap
+  I always felt in SE conversations — building real systems, hitting real implementation
+  problems, and developing hands-on technical fluency that holds up in front of engineers
+  and technical buyers. I'm targeting SE and PSE roles in SaaS and health tech where
+  commercial judgment and genuine technical depth both matter.

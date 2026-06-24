@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(echo \"Solutions Engineer role at TestCo. Must have 3+ years SE experience.\")",
+      "Bash(pipeline run *)",
+      "Bash(pipeline show *)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(where pipeline *)",
+      "Bash(\"C:\\\\Users\\\\evanh\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\" -m pytest tests/ -v)",
+      "Bash(Remove-Item -Recurse -Force runs\\\\testco-solutions-engineer-2026-05-05 -ErrorAction SilentlyContinue)",
+      "Bash(pipeline resume *)"
+    ]
+  }
+}

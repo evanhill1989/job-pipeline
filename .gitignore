@@ -1,0 +1,10 @@
+.env
+profile.yaml
+runs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+*.egg-info/
+.ruff_cache/
